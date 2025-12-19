@@ -1,8 +1,8 @@
 # CanteenGo – Praktikum Pemrograman Mobile 2
 
-**Nama**: _SITA NOVITASARI_  
-**NPM**: _085023006_  
-**Mata Kuliah**: _PRAKTIKUM PEMROGRAMAN MOBILE 2_
+**Nama**: _ulfa dila ode_  
+**NPM**: _085023026_  
+**Mata Kuliah**: _Praktikum pemograman mobile_
 
 Proyek ini menerapkan pola feature-first dengan pemisahan presentation, domain, data, dan core. Data menu dibaca dari Supabase dengan caching Isar, dan state dikelola dengan Riverpod.
 
